@@ -1,0 +1,14 @@
+{
+  "name": "blackbase",
+  "displayName": "Blackbase",
+  "version": "1.0.0",
+  "description": "Find and read your files in Blackbase, write and translate website drafts, and set up and check your website.",
+  "author": {
+    "name": "Blackbase",
+    "url": "https://blackbase.io"
+  },
+  "homepage": "https://blackbase.io",
+  "license": "MIT",
+  "icon": "./logo.png",
+  "documentationUrl": "https://blackbase.io/ai-apps"
+}
